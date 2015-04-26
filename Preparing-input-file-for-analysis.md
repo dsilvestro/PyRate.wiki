@@ -1,0 +1,23 @@
+The PyRate program requires a specific format for the input data, so please follow the next steps carefully. A correctly formatted input file can be generated using an R function provided in the script ‘pyrate_utilities.r’ starting from a table with the fossil occurrence data. 
+
+
+***
+
+All fossil occurrences need to be provided in a table (a tab-delimited text file), with species names, their status ("extant" or "extinct"), and minimum and maximum ages as the columns. The minimum and maximum ages commonly correspond to the temporal boundaries of the stage a particular fossil is assigned to and are generally available from the databases. At present, PyRate can not deal with missing information in these four columns, so make sure that you remove these entries beforehand. One additional column may be added providing a trait value, if available, which can be used in the birth-death analysis (note that here, missing data are allowed, and should be given as  NA). A typical input file may look like this:
+
+`Species				Status	MinT	 MaxT    Trait`  
+`Ursus_etruscus			extinct	 1.9	  2.6		 90  `  
+`Ursus_etruscus			extinct	 1.2	  1.8		 90  `  
+`Ursus_etruscus			extinct	 2.6	  3.4		 90  `  
+`Agriotherium_insigne		extinct	 4.2	  5.3		285  `  
+`Ursavus_brevirhinus		extinct	 8.2	  9.0		 80  `  
+`Ursavus_brevirhinus		extinct	11.2	 15.2		 80  `  
+`Agriotherium_intermedium	extinct	 3.4	  4.2		 NA  `  
+`...					...		 ...	  ...		...	`  
+
+This file can then be processed using the R function `extract.ages` from the R utilities script provided with PyRate package. To load the `extract.ages` function, open an R console and type:
+
+`> source(file = "/path_to_file/pyrate_utilities.r")`
+
+The `extract.ages` function needs the path to the file containing the raw data and has a few options that can be specified.
+
