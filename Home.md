@@ -5,7 +5,7 @@ Silvestro, D., Schnitzler, J., Liow, L.H., Antonelli, A. & Salamin, N. (2014) Ba
 
 Silvestro, D., Salamin, N., Schnitzler, J. (in review) PyRate: A new program to estimate speciation and extinction rates from incomplete fossil record.
 
-Please report suggestions and bugs to this [email address](pyrate.help@gmail.com) 
+Please report suggestions and bugs to this [email address](mailto:pyrate.help@gmail.com) 
 
 ## Compatibility and installation
 PyRate has been tested under Unix operating systems (Mac OS 10.6 or higher and Cent OS 6) and under Windows (XP and 7) using Python 2.6 – 2.7. The program requires the library argparse, which needs to be installed manually under Python 2.6 (it can be found here: https://code.google.com/p/argparse/), whereas it is part of the default installation in Python 2.7. Please note that Python 3.x is currently not supported, Python 2.7.x can be found here: https://www.python.org/downloads/.
