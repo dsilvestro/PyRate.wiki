@@ -19,5 +19,22 @@ This file can then be processed using the R function `extract.ages` from the R u
 
 `> source(file = "/path_to_file/pyrate_utilities.r")`
 
+### `extract.ages`
 The `extract.ages` function needs the path to the file containing the raw data and has a few options that can be specified.
+
+##### `replicates`  
+This option allows the user to generate several replicates of the data set in 	a single input file, each time re-drawing the ages of the occurrences at random from uniform distributions with boundaries MinT and MaxT. The 	replicates can be analyzed in different runs (see PyRate command -j) and combining the results of these replicates is a way to account for the uncertainty of the true ages of the fossil occurrences (see also Silvestro et al. 2014).
+Examples:  
+`replicates=1`  (default, generates 1 data set)  
+`replicates=10`  (generates 10 random replicates of the data set)
+	
+##### `cutoff` 
+Specify a threshold to exclude fossil occurrences with a high temporal uncertainty, i.e. with a wide temporal range between MinT and MaxT. Examples:  
+`cutoff=NULL` (default; all occurrences are kept in the data set)  
+`cutoff=5` (all occurrences with a temporal range of 5 Myr or higher are excluded from the data set)
+
+##### `random`  
+Specify whether to take a random age (between MinT and MaxT) for each 	occurrence or the midpoint age. Note that this option defaults to `TRUE` if several replicates are generated (i.e. replicates > 1). Examples:  
+`random = TRUE`  (default)  
+`random = FALSE`  (use midpoint ages)
 
