@@ -38,3 +38,9 @@ Specify whether to take a random age (between MinT and MaxT) for each 	occurrenc
 `random = TRUE`  (default)  
 `random = FALSE`  (use midpoint ages)
 
+---
+The extract.ages function can be called in an R console as follows:
+
+`> extract.ages(file = "/path_to_file/Ursidae.txt", replicates=10, cutoff=5, random=TRUE)` 
+
+This resamples 10 times the age of fossil occurrences randomly within the respective temporal ranges and generates a Python file (here called 'Ursidae_PyRate.py') that can now be imported in PyRate for diversification rate analyses. 
