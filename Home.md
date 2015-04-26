@@ -1,9 +1,9 @@
 # PyRate Manual  – draft 
 PyRate is a Python program to estimate speciation, extinction, and preservation rates from fossil occurrence data using a Bayesian framework. The methods and the program are described here:
 
-Silvestro, D., Schnitzler, J., Liow, L.H., Antonelli, A. & Salamin, N. (2014) Bayesian Estimation of Speciation and Extinction from Incomplete Fossil Occurrence Data. Systematic Biology, 63, 349–367.
+Silvestro, D., Schnitzler, J., Liow, L.H., Antonelli, A. & Salamin, N. (2014) _Bayesian Estimation of Speciation and Extinction from Incomplete Fossil Occurrence Data_. Systematic Biology, 63, 349–367.
 
-Silvestro, D., Salamin, N., Schnitzler, J. (2014) PyRate: A new program to estimate speciation and extinction rates from incomplete fossil record. Methods in Ecology and Evolution, 5, 1126–1131
+Silvestro, D., Salamin, N., Schnitzler, J. (2014) _PyRate: A new program to estimate speciation and extinction rates from incomplete fossil record_. Methods in Ecology and Evolution, 5, 1126–1131
 
 Please report suggestions and bugs to this [email address](mailto:pyrate.help@gmail.com) 
 
