@@ -10,7 +10,7 @@ Please report suggestions and bugs to this [email address](mailto:pyrate.help@gm
 ## Compatibility and installation
 PyRate has been tested under Unix operating systems (Mac OS 10.6 or higher and Cent OS 6) and under Windows (XP and 7) using Python 2.6 – 2.7. The program requires the library argparse, which needs to be installed manually under Python 2.6 (it can be found here: https://code.google.com/p/argparse/), whereas it is part of the default installation in Python 2.7. Please note that Python 3.x is currently not supported, Python 2.7.x can be found here: https://www.python.org/downloads/.
 
-The libraries numpy and scipy are required. Source files and installers are available here: http://sourceforge.net/projects/numpy/files/ and http://sourceforge.net/projects/scipy/files/. Under UNIX systems, PyRate will use the library multiprocessing and thread (if available) and implement parallel computation of the likelihoods (see command -thread). 
+The libraries numpy and scipy are required. Source files and installers are available here: http://sourceforge.net/projects/numpy/files/ and http://sourceforge.net/projects/scipy/files/. Alternatively, you can download the requirements.txt file and use `pip install -r requirements.txt` to install them from Terminal (UNIX systems). Under UNIX systems, PyRate will use the library multiprocessing and thread (if available) and implement parallel computation of the likelihoods (see command -thread). 
 
 
 To launch a PyRate analysis on UNIX browse via Terminal to the PyRate directory and type:
