@@ -1,1 +1,6 @@
-#### For questions, suggestions or bugs [contact us](mailto:pyrate.help@gmail.com)!
+##### For questions, suggestions or bugs [contact us](mailto:pyrate.help@gmail.com)!
+
+##### To set up an analysis:
+1) [prepare input files](https://github.com/dsilvestro/PyRate/wiki/1.-Preparing-input-file)  
+2) launch PyRate providing an [input file](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#input-files-working-directory) and [analysis settings](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#main-analysis-settings)  
+3) [Summarize](https://github.com/dsilvestro/PyRate/wiki/3.-Summarize-PyRate-results) the results and generate [rates-through-time plots](https://github.com/dsilvestro/PyRate/wiki/3.-Summarize-PyRate-results#plotsummarize-results)
