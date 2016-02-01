@@ -1,1 +1,1 @@
-To report suggestions or bugs [contact us](mailto:pyrate.help@gmail.com) 
+#### For questions, suggestions or bugs [contact us](mailto:pyrate.help@gmail.com)!
