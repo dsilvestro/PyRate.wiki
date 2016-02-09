@@ -9,8 +9,8 @@ Please report suggestions and bugs to this [email address](mailto:pyrate.help@gm
 ***
 
 #### `PyRate.py` 
-PyRate.py implements the main functions to infer speciation and extinction rates through time and preservation rates (commands and options are detailed [here](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list)). It also includes a model to infer [trait dependent speciation and extinction](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#settings-for-trait-correlated-rates-covar-models). Correctly formatted input files [can be generated using the R script `pyrate_utilities.r`](https://github.com/dsilvestro/PyRate/wiki/1.-Preparing-input-file).
-The main methods implemented in and the program are described here:
+PyRate.py implements the main functions to infer speciation and extinction rates through time and preservation rates (commands and options are detailed [here](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list)). It also includes a model to infer [trait dependent speciation and extinction](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#settings-for-trait-correlated-rates-covar-models). 
+A standard PyRate analysis requires three steps: (1) Prepare an [input file](https://github.com/dsilvestro/PyRate/wiki/1.-Preparing-input-file); (2) launch PyRate providing an [input file](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#input-files-working-directory) and [analysis settings](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#main-analysis-settings); and (3) [Summarize](https://github.com/dsilvestro/PyRate/wiki/3.-Summarize-PyRate-results) the results and generate [rates-through-time plots](https://github.com/dsilvestro/PyRate/wiki/3.-Summarize-PyRate-results#plotsummarize-results). The main methods implemented in and the program are described here:
 
 Silvestro, D., Schnitzler, J., Liow, L.H., Antonelli, A. & Salamin, N. (2014) _Bayesian Estimation of Speciation and Extinction from Incomplete Fossil Occurrence Data_. Systematic Biology, 63, 349–367.
 
