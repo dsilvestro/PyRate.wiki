@@ -1,0 +1,24 @@
+### PyRateContinuous - Generating input files
+PyRateContinuous implements birth-death models in which speciation (origination) and extinction rates change through time as the result of a time continuous variable, e.g. the clade's own diversity or an external factor such as paleo-temperature. The program does not model preservation and assumes that the times of origination and extinction of each lineage are known or have been estimated, typically in an [previous PyRate analysis](https://github.com/dsilvestro/PyRate/wiki/3.-Summarize-PyRate-results#_mcmclog).
+Thus, the input file for `PyRateContinuous.py` is a simple table with the times of origin and extinction of each species. The table is formatted as tab-separated text file with the first line containing column headers followed by one row for each species. Each row contains 4 columns: the first column indicates the clade assignment of species, this is only useful in MCDD analyses (Wiki page for PyRateMCDD is under construction) and should be filled with 0s for all other analyses. The second column indicates a species numeric identifier (this values are arbitrary and only used for reference). Finally the third and fourth column contain the time of origin and extinction of each species, respectively. **The input files for PyRateContinuous can be generated from PyRate *_mcmc.log files using the following command:**
+
+##### `-ginput`  
+This command analyzes one or multiple PyRate-generated [log files](https://github.com/dsilvestro/PyRate/wiki/3.-Summarize-PyRate-results#_mcmclog) to produce a file that can be used in subsequent analyses in [PyRateContinuous](https://github.com/dsilvestro/PyRate/wiki#pyratecontinuouspy-requires-library-pyrate_lib) or [PyRate](https://github.com/dsilvestro/PyRate/wiki#pyratepy), using the flag `-d`. This command takes as argument either a log file or a directory containing log files. Mean posterior times of origination and extinction are calculated from each log file after excluding burnin (the number of samples excluded is set with the command `-b`).  
+Examples:  
+`python PyRateContinuous.py -ginput path_to_log_file/Ursidae_1_mcmc.log -b 100` # generates a file named `Ursidae_1_se_est.txt` with the estimated times of origination and extinction for each species, after excluding the first 100 samples as burnin.  
+`python PyRateContinuous.py path_to_log_file/ -b 100` # generates as many files as the number of `*mcmc.log` files found in the directory.  
+`python PyRateContinuous.py path_to_log_file/ -b 100 -tag Ursidae` # generates a single file with the estimated times of origination and extinction for each species combining all log files containing the "Ursidae" in their file names. The different log files are treated as replicates of the same analysis . The individual replicates can be analyzed in subsequent analyses in PyRate and PyRateContinuous using the [command `-j`](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#-j).
+
+***
+### Setting up an analysis
+##### `-d`
+Input files are provided using this flag. More details can be found [here](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#-d) and above.
+
+##### `-DD`
+Use the `-DD` command to run **diversity dependence models**, in which origination and extinction rates may correlate [linearly]() or [exponentially]() to the clade own diversity. The estimated diversity dependent parameters are logged to the output as `Gl` and `Gm` for speciation and extinction, respectively.
+
+##### `-c`
+Provide the covariate files.
+
+##### `-m`
+model: "-1" constant rate, "0" exponential, "1" linear
