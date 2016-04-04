@@ -14,11 +14,11 @@ Examples:
 ##### `-d`
 Input files are provided using this flag. More details can be found [here](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#-d) and above.
 
-##### `-DD`
-Use the `-DD` command to run **diversity dependence models**, in which origination and extinction rates may correlate [linearly]() or [exponentially]() to the clade own diversity. The estimated diversity dependent parameters are logged to the output as `Gl` and `Gm` for speciation and extinction, respectively.
+##### `-DD`  
+Use the `-DD` command to run **diversity dependence models**, in which origination and extinction rates may correlate [linearly or exponentially](https://github.com/dsilvestro/PyRate/wiki/PyRateContinuous#-m) to the clade own diversity. The estimated diversity dependent parameters are logged to the output as `Gl` and `Gm` for speciation and extinction, respectively.
 
-##### `-c`
-Provide the covariate files.
+##### `-c`  
+In alternative to the diversity dependent model, the user can provide a table reporting the values of a variable (e.g. a paleoclimate proxy) and its times of change. The table is a tab-separated text file with header and two columns indicating the time of change and the value of the variable. An [example file is provided here](https://github.com/dsilvestro/PyRate/blob/master/example_files/temperature.txt). Linear or exponential correlations between the variable and origination and extinction rates can be assumed [using the command `-m`](https://github.com/dsilvestro/PyRate/wiki/PyRateContinuous#-m). The estimated correlation parameters are logged to the output as `Gl` and `Gm` for speciation and extinction, respectively.
 
 ##### `-m`
 model: "-1" constant rate, "0" exponential, "1" linear
