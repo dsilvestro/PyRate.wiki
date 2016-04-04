@@ -12,7 +12,7 @@ Examples:
 ***
 ### Setting up an analysis
 ##### `-d`
-Input files are provided using this flag. More details can be found [here](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#-d) and above.
+Input files are provided using this command. More details can be found [here](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#-d) and above.
 
 ##### `-DD`  
 Use the `-DD` command to run **diversity dependence models**, in which origination and extinction rates may correlate [linearly or exponentially](https://github.com/dsilvestro/PyRate/wiki/PyRateContinuous#-m) to the clade own diversity. The estimated diversity dependent parameters are logged to the output as `Gl` and `Gm` for speciation and extinction, respectively.
