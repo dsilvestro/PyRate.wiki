@@ -18,28 +18,31 @@ Silvestro, D., Salamin, N., Schnitzler, J. (2014) _PyRate: A new program to esti
 
 ---  
 
-#### `PyRateContinuous.py` [requires library [pyrate_lib](https://github.com/dsilvestro/PyRate/tree/master/pyrate_lib)]
+#### `PyRateContinuous.py` [requires library [pyrate_lib](https://github.com/dsilvestro/PyRate/wiki#pyrate_lib)]
 This program implements a birth-death model in which rates vary through time through linear or exponential correlations with a time continuous variable. A [detailed command list is in preparation](https://github.com/dsilvestro/PyRate/wiki/PyRateContinuous). The model implemented here is described in:
 
 Silvestro D., Antonelli A., Salamin N., Quental T. B. (2015) The role of clade competition in the diversification of North American canids. PNAS, 112, 8684-8689.
 
 ---
 
-#### `PyRateMCDD.py` [requires library [pyrate_lib](https://github.com/dsilvestro/PyRate/tree/master/pyrate_lib)]
+#### `PyRateMCDD.py` [requires library [pyrate_lib](https://github.com/dsilvestro/PyRate/wiki#pyrate_lib)]
 This program implements a Multiple Clade Diversity Dependence model (MCDD) in which speciation and extinction rates may change through time as the result of diversity dependence effects within and between clades. A detailed command list is in preparation. The MCDD model is described here:
 
 Silvestro D., Antonelli A., Salamin N., Quental T. B. (2015) The role of clade competition in the diversification of North American canids. PNAS, 112, 8684-8689.
 
 ---
 
-#### `PyRateDES.py` [requires library [pyrate_lib](https://github.com/dsilvestro/PyRate/tree/master/pyrate_lib)]
+#### `PyRateDES.py` [requires library [pyrate_lib](https://github.com/dsilvestro/PyRate/wiki#pyrate_lib)]
 This program implements a Dispersal Extinction Sampling model (DES), which uses fossil occurrences in two discrete areas to estimate rates of dispersal between areas and rates of local extinction within areas, while incorporating sampling biases. Correctly formatted input files can be generated using the script `DES_input_preparation.R` as described [here](https://github.com/dsilvestro/PyRate/wiki/4.-Running-DES#input-data-preparation). A detailed command list is in preparation. The MCDD model is described here:
 
 Silvestro, D., Zizka A., Bacon C. D., Cascales-Minana B. and Salamin, N., Antonelli, A. (2016) Fossil Biogeography: A new model to infer dispersal, extinction and sampling from paleontological data. Phil Trans Roy Soc B, doi: 10.1098/rstb.2015.0225.
 
+---
+
+#### `pyrate_lib` 
+The library [pyrate_lib](https://github.com/dsilvestro/PyRate/tree/master/pyrate_lib)] contains various functions that are used by several PyRate programs. The library does not require any installation. Simply, **when you run a program requiring `pyrate_lib` (e.g. [`PyRateContinuous`](https://github.com/dsilvestro/PyRate/wiki#pyratecontinuouspy-requires-library-pyrate_lib)), the folder `pyrate_lib` needs to be in the same directory as the the program**. 
+
 ***
-
-
 
 
 
