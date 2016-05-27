@@ -40,7 +40,7 @@ Silvestro, D., Zizka A., Bacon C. D., Cascales-Minana B. and Salamin, N., Antone
 ---
 
 #### `pyrate_lib` 
-The library [pyrate_lib](https://github.com/dsilvestro/PyRate/tree/master/pyrate_lib)] contains various functions that are used by several PyRate programs. The library does not require any installation. Simply, **when you run a program requiring `pyrate_lib` (e.g. [`PyRateContinuous`](https://github.com/dsilvestro/PyRate/wiki#pyratecontinuouspy-requires-library-pyrate_lib)), the folder `pyrate_lib` needs to be in the same directory as the the program**. 
+The library [pyrate_lib](https://github.com/dsilvestro/PyRate/tree/master/pyrate_lib)] contains various functions that are used by several PyRate programs. The library does not require any installation. Simply, **when you run a program requiring `pyrate_lib` (e.g. [`PyRateContinuous`](https://github.com/dsilvestro/PyRate/wiki#pyratecontinuouspy-requires-library-pyrate_lib)), the folder `pyrate_lib` needs to be in the same directory as the program**. 
 
 ***
 
