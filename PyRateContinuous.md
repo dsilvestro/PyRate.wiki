@@ -14,6 +14,9 @@ Examples:
 ##### `-d`
 Input files are provided using this command. More details can be found [here](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#-d) and above.
 
+##### `-A`
+Set the MCMC algorithm: Use `-A 0` for parameter estimation and `-A 1` to estimate model marginal likelihood for model testing ([More details here](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#-a)).
+
 ##### `-DD`  
 Use the `-DD` command to run **diversity dependence models**, in which origination and extinction rates may correlate [linearly or exponentially](https://github.com/dsilvestro/PyRate/wiki/PyRateContinuous#-m) to the clade own diversity. The estimated diversity dependent parameters are logged to the output as `Gl` and `Gm` for speciation and extinction, respectively.
 
@@ -21,4 +24,7 @@ Use the `-DD` command to run **diversity dependence models**, in which originati
 In alternative to the diversity dependent model, the user can provide a table reporting the values of a **variable (e.g. a paleoclimate proxy) and its times of change**. The table is a tab-separated text file with header and two columns indicating the time of change and the value of the variable. An [example file is provided here](https://github.com/dsilvestro/PyRate/blob/master/example_files/temperature.txt). Linear or exponential correlations between the variable and origination and extinction rates can be assumed [using the command `-m`](https://github.com/dsilvestro/PyRate/wiki/PyRateContinuous#-m). The estimated correlation parameters are logged to the output as `Gl` and `Gm` for speciation and extinction, respectively.
 
 ##### `-m`
-model: "-1" constant rate, "0" exponential correlation, "1" linear correlation [more details soon]
+Set the correlation model. There are three available options:  
+`-m -1` no correlation. This option fits a constant rate birth-death model and is mostly useful for model comparisons using marginal likelihoods .  
+`-m 0` exponential correlation (default; see Equation 7 in [Silvestro et al. 2015 PNAS](http://www.pnas.org/content/suppl/2015/06/23/1502803112.DCSupplemental/pnas.1502803112.sapp.pdf))  
+`-m 1` linear correlation.  
