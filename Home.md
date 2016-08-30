@@ -19,7 +19,7 @@ Silvestro, D., Salamin, N., Schnitzler, J. (2014) _PyRate: A new program to esti
 ---  
 
 #### `PyRateContinuous.py` [requires library [pyrate_lib](https://github.com/dsilvestro/PyRate/wiki#pyrate_lib)]
-This program implements a birth-death model in which rates vary through time through linear or exponential correlations with a time continuous variable. A [detailed command list is in preparation](https://github.com/dsilvestro/PyRate/wiki/PyRateContinuous). The model implemented here is described in:
+This program implements a birth-death model in which rates vary through time through linear or exponential correlations with a time continuous variable. A [detailed command list is in preparation](https://github.com/dsilvestro/PyRate/wiki/4.-PyRateContinuous. The model implemented here is described in:
 
 Silvestro D., Antonelli A., Salamin N., Quental T. B. (2015) The role of clade competition in the diversification of North American canids. PNAS, 112, 8684-8689.
 
