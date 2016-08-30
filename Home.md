@@ -33,7 +33,7 @@ Silvestro D., Antonelli A., Salamin N., Quental T. B. (2015) The role of clade c
 ---
 
 #### `PyRateDES.py` [requires library [pyrate_lib](https://github.com/dsilvestro/PyRate/wiki#pyrate_lib)]
-This program implements a Dispersal Extinction Sampling model (DES), which uses fossil occurrences in two discrete areas to estimate rates of dispersal between areas and rates of local extinction within areas, while incorporating sampling biases. Correctly formatted input files can be generated using the script `DES_input_preparation.R` as described [here](https://github.com/dsilvestro/PyRate/wiki/4.-Running-DES#input-data-preparation). A detailed command list is in preparation. The MCDD model is described here:
+This program implements a Dispersal Extinction Sampling model (DES), which uses fossil occurrences in two discrete areas to estimate rates of dispersal between areas and rates of local extinction within areas, while incorporating sampling biases. Correctly formatted input files can be generated using the script `DES_input_preparation.R` as described [here](https://github.com/dsilvestro/PyRate/wiki/5.-Dispersal-Extinction-Sampling-model). A detailed command list is in preparation. The MCDD model is described here:
 
 Silvestro, D., Zizka A., Bacon C. D., Cascales-Minana B. and Salamin, N., Antonelli, A. (2016) Fossil Biogeography: A new model to infer dispersal, extinction and sampling from paleontological data. Phil Trans Roy Soc B, doi: 10.1098/rstb.2015.0225.
 
