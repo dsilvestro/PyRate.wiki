@@ -1,4 +1,4 @@
-# PyRate Manual  – v. 0.604 
+# PyRate Manual 
 **PyRate is a Python program to estimate macroevolutionary rates from fossil occurrence data using a Bayesian framework.** It includes several methods to infer **speciation, extinction, and dispersal rates**, how they vary through time and whether they correlate with **traits** (e.g. body size) or respond to **continuous variables** (e.g. climate proxies) or **competitive effects** (through diversity dependence). Macroevolutionary rates are jointly estimated with **preservation rates**, describing processes of fossilization, sampling and identification of organisms. 
 
 Installation and requirements are described [here](https://github.com/dsilvestro/PyRate/wiki#compatibility-and-installation). For questions, suggestions or bugs **[contact us](mailto:pyrate.help@gmail.com)**!
@@ -10,7 +10,8 @@ Installation and requirements are described [here](https://github.com/dsilvestro
 
 #### `PyRate.py` 
 PyRate.py implements the main functions to infer speciation and extinction rates through time and preservation rates (commands and options are detailed [here](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list)). It also includes a model to infer [trait dependent speciation and extinction](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#settings-for-trait-correlated-rates-covar-models). 
-A standard PyRate analysis requires three steps: (1) Prepare an [input file](https://github.com/dsilvestro/PyRate/wiki/1.-Preparing-input-file); (2) launch PyRate providing an [input file](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#input-files-working-directory) and [analysis settings](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#main-analysis-settings); and (3) [Summarize](https://github.com/dsilvestro/PyRate/wiki/3.-Summarize-PyRate-results) the results and generate [rates-through-time plots](https://github.com/dsilvestro/PyRate/wiki/3.-Summarize-PyRate-results#plotsummarize-results). The main methods implemented in and the program are described here:
+A standard PyRate analysis requires three steps: (1) Prepare an [input file](https://github.com/dsilvestro/PyRate/wiki/1.-Preparing-input-file); (2) launch PyRate providing an [input file](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#input-files-working-directory) and [analysis settings](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#main-analysis-settings); and (3) [Summarize](https://github.com/dsilvestro/PyRate/wiki/3.-Summarize-PyRate-results) the results and generate [rates-through-time plots](https://github.com/dsilvestro/PyRate/wiki/3.-Summarize-PyRate-results#plotsummarize-results). **A tutorial is available [here](https://github.com/dsilvestro/PyRate/blob/master/tutorials/pyrate_tutorial_1.md#pyrate-tutorial-1).**  
+The main methods implemented in and the program are described here:
 
 Silvestro, D., Schnitzler, J., Liow, L.H., Antonelli, A. & Salamin, N. (2014) _Bayesian Estimation of Speciation and Extinction from Incomplete Fossil Occurrence Data_. Systematic Biology, 63, 349–367.
 
