@@ -1,4 +1,7 @@
-# PyRate Manual 
+<img src="https://github.com/dsilvestro/PyRate/blob/master/pyrate_lib/PyRate_logo1024.png" align="left" width="80">  
+  
+
+# PyRate Manual  
 **PyRate is a Python program to estimate macroevolutionary rates from fossil occurrence data using a Bayesian framework.** It includes several methods to infer **speciation, extinction, and dispersal rates**, how they vary through time and whether they correlate with **traits** (e.g. body size) or respond to **continuous variables** (e.g. climate proxies) or **competitive effects** (through diversity dependence). Macroevolutionary rates are jointly estimated with **preservation rates**, describing processes of fossilization, sampling and identification of organisms. 
 
 Installation and requirements are described [here](https://github.com/dsilvestro/PyRate/wiki#compatibility-and-installation). For questions, suggestions or bugs **[contact us](mailto:pyrate.help@gmail.com)**!
