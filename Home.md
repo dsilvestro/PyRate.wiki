@@ -7,7 +7,7 @@
 Installation and requirements are described [here](https://github.com/dsilvestro/PyRate/wiki#compatibility-and-installation). For questions, suggestions or bugs **[contact us](mailto:pyrate.help@gmail.com)**!
 
 
-**The PyRate package includes several programs implementing different models.**
+**The PyRate package includes several programs implementing different models. Simple tutorials demonstrating the most important features are available [here](https://github.com/dsilvestro/PyRate/tree/master/tutorials)**
 
 ***
 
