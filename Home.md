@@ -9,10 +9,9 @@ Installation and requirements are described [here](https://github.com/dsilvestro
 
 **The PyRate package includes several programs implementing different models. Simple tutorials demonstrating the most important features are available [here](https://github.com/dsilvestro/PyRate/tree/master/tutorials)**
 
-***
-
-
 <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International License</a>.
+
+***
 
 #### `PyRate.py` 
 PyRate.py implements the main functions to infer speciation and extinction rates through time and preservation rates (commands and options are detailed [here](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list)). It also includes a model to infer [trait dependent speciation and extinction](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#settings-for-trait-correlated-rates-covar-models). 
