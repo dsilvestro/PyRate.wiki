@@ -11,6 +11,9 @@ Installation and requirements are described [here](https://github.com/dsilvestro
 
 ***
 
+
+<a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International License</a>.
+
 #### `PyRate.py` 
 PyRate.py implements the main functions to infer speciation and extinction rates through time and preservation rates (commands and options are detailed [here](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list)). It also includes a model to infer [trait dependent speciation and extinction](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#settings-for-trait-correlated-rates-covar-models). 
 A standard PyRate analysis requires three steps: (1) Prepare an [input file](https://github.com/dsilvestro/PyRate/wiki/1.-Preparing-input-file); (2) launch PyRate providing an [input file](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#input-files-working-directory) and [analysis settings](https://github.com/dsilvestro/PyRate/wiki/2.-PyRate:-command-list#main-analysis-settings); and (3) [Summarize](https://github.com/dsilvestro/PyRate/wiki/3.-Summarize-PyRate-results) the results and generate [rates-through-time plots](https://github.com/dsilvestro/PyRate/wiki/3.-Summarize-PyRate-results#plotsummarize-results). **A tutorial is available [here](https://github.com/dsilvestro/PyRate/blob/master/tutorials/pyrate_tutorial_1.md#pyrate-tutorial-1).**  
@@ -70,5 +73,3 @@ If you are using Windows, please make sure that the path to python.exe is includ
 The function [`-plot`](https://github.com/dsilvestro/PyRate/wiki/3.-Summarize-PyRate-results) generates an R script that is used to produce a graphic output. The script is automatically executed by PyRate using the shell command `RScript`. If you are using Windows, please make sure that the path to Rscript.exe is included in the PATH environment variables (default in Mac/Linux). To do so, edit the PATH environment variable and add the \bin\ folder of the R installation (e.g. ‘C:\Program Files\R\R-2.14.0\bin\i386’). An easy tutorial how to do that can be found for example on the Java website: https://www.java.com/en/download/help/path.xml 
 
 The R script pyrate_utilities.r was tested under R version 2.x and 3.x. The function `fit.prior` requires the package fitdistrplus.
-
-<a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International License</a>.
